@@ -1,0 +1,107 @@
+body,html{
+  background-color: #04030B;
+}
+a {
+  color: #FFFFFF;
+}
+/*contact*/
+.contact {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-image: url("/okspin/img/contact/contact_bg_pc.jpg");
+  background-position: center;
+  background-size: auto 100%;
+  background-repeat: no-repeat;
+}
+.contact > section {
+  display: flex;
+  width: 1140px;
+  height: 100%;
+  margin: 0 auto;
+  flex-direction: column;
+  padding: 80px 0;
+  opacity: 0;
+  position: relative;
+  top: -60px;
+}
+.contact > .sub_successful {
+  display: flex;
+  padding: 120px 0;
+  opacity: 1;
+  align-items: center;
+}
+.sub_successful .title {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  color: #FFFFFF;
+}
+.sub_successful .desc {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 28px;
+  color: #FFFFFF;
+  margin-top: 16px;
+}
+.sub_successful .subImgBox {
+  width: 360px;
+  height: 360px;
+  margin-top: 24px;
+}
+.subImgBox img {
+  width: 100%;
+  height: 100%;
+}
+@media (min-width: 640px) and (max-width: 1139px) {
+  .contact {
+    background-image: url("/okspin/img/contact/contact_bg_mo.jpg");
+  }
+  .contact > section {
+    width: 100vw;
+    padding: 40px 64px;
+  }
+  .contact > .sub_successful {
+    padding: 80px 0;
+  }
+  .sub_successful .subImgBox {
+    width: 240px;
+    height: 240px;
+  }
+  .contact_section .title {
+    font-size: 34px;
+    text-align: center;
+  }
+  .contact_section .desc {
+    font-size: 24px;
+    margin-top: 16px;
+    text-align: center;
+  }
+}
+@media (min-width: 320px) and (max-width: 639px) {
+  .contact {
+    background-image: url("/okspin/img/contact/contact_bg_mo.jpg");
+  }
+  .contact > section {
+    width: 100vw;
+    padding: 40px 24px;
+  }
+  .contact > .sub_successful {
+    padding: 80px 0;
+  }
+  .sub_successful .title {
+    font-size: 34px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .sub_successful .desc {
+    font-size: 24px;
+    text-align: center;
+  }
+  .sub_successful .subImgBox {
+    width: 240px;
+    height: 240px;
+  }
+}
+/*contact*/

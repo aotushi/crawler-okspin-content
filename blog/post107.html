@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- metas -->
+    <meta charset="utf-8">
+    <meta name="author" content="HuiYing" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="keywords" content="blog" />
+    <meta name="description" content="OKS-BlogGrid" />
+    <meta property="og:image" content="	https://www.huiying.tech/img/logos/logo-inner.svg" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <!-- title  -->
+    <title>
+        Blog - HuiYing
+    </title>
+    <!-- favicon -->
+    <!--<link rel="shortcut icon" href="https://www.huiying.tech/img/core-img/white_favicon.svg">-->
+    <!-- <link rel="shortcut icon" href="/img/logos/apple-touch-icon-57x57.png" /> -->
+    <link rel="shortcut icon" href="/huiying/img/huiying_favicon.svg">
+    <link rel="apple-touch-icon" href="/img/logos/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/img/logos/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/img/logos/apple-touch-icon-114x114.png" />
+
+    <!-- plugins -->
+    <link rel="stylesheet" href="/css/plugins.css">
+
+    <!-- search css -->
+    <link rel="stylesheet" href="/search/search.css">
+
+    <!-- quform css -->
+    <link rel="stylesheet" href="/quform/css/base.css">
+
+    <!-- theme core css -->
+    <link href="/css/styles.css" rel="stylesheet">
+
+    <!-- custom css -->
+    <link href="/css/custom.css" rel="stylesheet">
+    <!--<link rel="stylesheet" type="text/css" href="/huiying/css/common.css">-->
+    <link rel="stylesheet" type="text/css" href="/huiying/css/header.css">
+    <link rel="stylesheet" type="text/css" href="/huiying/css/footer.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #050818;
+            --primary: #2979FF;
+            --accent-cyan: #00E5FF;
+            --gradient-primary: linear-gradient(135deg, #2979FF 0%, #00E5FF 100%);
+            --text-primary: #FFFFFF;
+            --text-secondary: rgba(255, 255, 255, 0.70);
+            --border-subtle: rgba(255, 255, 255, 0.08);
+            --border-glow: rgba(41, 121, 255, 0.35);
+            --font-primary: 'Inter', 'HarmonyOSHans-Light', 'Arial', sans-serif;
+            --glow-primary: 0 0 24px rgba(41, 121, 255, 0.25);
+        }
+
+        .os-navBox a {
+            text-decoration: none;
+            font-family: var(--font-primary) !important;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .os-navBox img {
+            display: block;
+        }
+    </style>
+</head>
+<style>
+    .footer-style1 {
+        margin-top: 0 !important;
+    }
+
+    .post-img {
+        width: 100%;
+    }
+
+    .post-content section {
+        overflow: initial !important;
+    }
+
+    .img {
+        height: auto !important;
+    }
+
+    body,
+    html {
+        background-color: white;
+    }
+
+    .post-content {
+        background-color: white;
+        color: #282b2d;
+    }
+
+    .side-bar {
+        background-color: white;
+        color: #282b2d;
+    }
+</style>
+
+<body>
+    <div class="mask"></div>
+    <div class="navPop os-navBox">
+        <section>
+            <div class="nav-linkBox">
+                <a class="nav-linkItem" href="/blog/report">Report</a>
+                <a class="nav-linkItem" href="/contact.html">Contact us</a>
+                <!--<a class="nav-linkItem" href="/pricing.html">Pricing</a>-->
+            </div>
+            <div class="nav-loginBox">
+                <span class="nav-loginItem nav-signIn"><a href="https://admin.zcsxam.com" target="_blank">Sign
+                        in</a></span>
+                <span class="nav-loginItem nav-singUp"><a href="/contact.html">Sign up</a></span>
+            </div>
+        </section>
+    </div>
+    <!--导航-->
+    <nav class="os-navBox">
+        <section>
+            <a class="logo" href="/"><img src="/img/logo.svg"
+                    style="width: 100%; height: 100% !important; object-fit: contain;" /></a>
+            <div class="navItemBox">
+
+                <a class="navItem" href="/">Home</a>
+
+
+                <a class="navItem" href="/blog/report">Report</a>
+
+
+                <a class="navItem" href="/contact.html">Contact us</a>
+
+                <span class="navItem"><a href="https://admin.zcsxam.com" target="_blank">Sign in</a></span>
+                <a class="nav-signUpBox" href="/contact.html">
+                    <span>Sign up</span>
+                    <svg width="96" height="32" viewBox="0 0 155 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M1.31023 44.0615L18.7869 25.5998C19.5258 24.6157 19.5258 23.3843 18.7869 22.4002L1.31023 3.93845C-0.166433 2.46178 1.06398 0 3.03319 0H34H36H119H130.704C131.443 0 131.936 0.246247 132.428 0.738794L152.858 22.4002C153.597 23.3843 153.597 24.6157 152.858 25.5998L132.428 47.2612C131.936 47.7538 131.443 48 130.704 48H119L36 48L34 48L3.03319 48C1.06398 48 -0.166433 45.5382 1.31023 44.0615Z"
+                            fill="#2C40D5" />
+                    </svg>
+                </a>
+            </div>
+            <div class="navItemBox-mobile">
+                <img src="/huiying/img/header/icon_menu.svg">
+            </div>
+            <div class="close-navItemBox-mobile">
+                <img src="/huiying/img/header/icon_close.svg">
+            </div>
+        </section>
+    </nav>
+
+    <!-- PAGE LOADING
+================================================== -->
+    <div id="preloader"></div>
+
+    <!-- MAIN WRAPPER
+================================================== -->
+    <div class="main-wrapper">
+        <section class="blogs">
+            <div class="container">
+                <div class="row">
+                    <!-- blog left -->
+                    <div class="col-lg-8 col-md-12 mb-1-9 mb-lg-0">
+                        <div class="posts-wrapper">
+                            <!-- post -->
+                            <div class="post-content">
+                                <div class="post-meta">
+                                    <div class="mb-1-6 mb-md-1-9">
+                                        <img src="/file/31/c9/31c9986dea8e105ea07f2bbec9f26cdd.png" alt="..."
+                                            class="post-img">
+                                    </div>
+                                    <h2 class="h3">
+                                        2021年工具类应用出海热门地区市场研究报告
+                                    </h2>
+                                    <ul class="meta-list ps-0">
+                                        <li>
+                                            <a href="#!">
+                                                <i class="fa fa-user me-1 text-primary-color"></i>
+                                                HuiYing
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#!">
+                                                <i class="fa fa-calendar me-1 text-primary-color"></i>
+                                                05 Jul. 2024
+                                            </a>
+                                        </li>
+                                        <!--<li class="mr-0">-->
+                                        <!--  <a href="#!">-->
+                                        <!--    <i class="fa fa-comments me-1 text-primary-color"></i>-->
+                                        <!--    10 Comments-->
+                                        <!--  </a>-->
+                                        <!--</li>-->
+                                    </ul>
+                                </div>
+                                <p>
+                                </p>
+                                <p>
+                                </p>
+                                <p>
+                                </p>
+                                <p>
+                                </p>
+                                <p><span
+                                        style="font-size: 12pt; color: rgb(0, 0, 0); font-family: &quot;思源黑体，Source Han Sans&quot;;">报告面对全球工具类应用市场，总结2021年4月~9月工具类应用市场发展现状，预测工具类应用发展趋势，为出海开发者提供市场方向。</span>
+                                </p>
+                                <p>
+                                </p>
+                                <p>
+                                </p>
+                                <p>
+                                </p>
+                                <p>
+                                </p>
+                                <p><br /></p>
+                                <p><span style="font-family: &quot;思源黑体，Source Han Sans&quot;;">详情请下载报告查看。</span></p>
+
+
+                                <style>
+                                    #company {
+                                        display: none;
+                                    }
+
+                                    #fullName {
+                                        display: none;
+                                    }
+
+                                    #emailText {
+                                        display: none;
+                                    }
+
+                                    #accountText {
+                                        display: none;
+                                    }
+
+                                    #robotText {
+                                        display: none;
+                                    }
+
+                                    #social {
+                                        width: 50%;
+                                        padding: 0;
+                                        border-top-right-radius: 0;
+                                        border-bottom-right-radius: 0;
+                                        padding: 0 0.75rem 0 .75rem;
+                                        background: url("/img/avatar/arrow.svg") no-repeat scroll 95% center transparent;
+                                        background-size: 9px;
+                                    }
+
+                                    .social_media:focus {
+                                        border: 1px solid #ced4da;
+                                    }
+                                </style>
+
+                                <div>
+                                    <div class="contact-wrapper">
+                                        <h3 class="h4 mb-1-6">Read the Report</h3>
+                                        <form class="enForm">
+                                            <div class="quform-elements">
+                                                <div class="row">
+                                                    <!-- Begin Text input element -->
+                                                    <div class="col-md-6">
+                                                        <div class="quform-element">
+                                                            <label for="name">Full Name<span
+                                                                    class="quform-required">*</span></label>
+                                                            <div class="quform-input">
+                                                                <input class="form-control" id="name" type="text"
+                                                                    name="full_name" placeholder="Full Name" />
+                                                                <div class="quform-errors-wrap" id="fullName">
+                                                                    <div class="quform-errors quform-cf"
+                                                                        style="display: block;">
+                                                                        <div class="quform-error">This field is required
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <!-- End Text input element -->
+
+                                                    <!-- Begin Text input element -->
+                                                    <div class="col-md-6">
+                                                        <div class="quform-element">
+                                                            <label for="email">Email <span
+                                                                    class="quform-required">*</span></label>
+                                                            <div class="quform-input">
+                                                                <input class="form-control" id="email" type="text"
+                                                                    name="email" placeholder="Email" />
+                                                                <div class="quform-errors-wrap" id="emailText">
+                                                                    <div class="quform-errors quform-cf"
+                                                                        style="display: block;">
+                                                                        <div class="quform-error">This field is required
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- End Text input element -->
+
+                                                    <!-- Begin Text input element -->
+                                                    <div class="col-md-6">
+                                                        <div class="quform-element">
+                                                            <label for="subject">Company Name
+                                                                <span class="quform-required">*</span>
+                                                            </label>
+                                                            <div class="quform-input">
+                                                                <input class="form-control" id="subject" type="text"
+                                                                    name="company_name" placeholder="Company Name " />
+                                                                <div class="quform-errors-wrap" id="company">
+                                                                    <div class="quform-errors quform-cf"
+                                                                        style="display: block;">
+                                                                        <div class="quform-error">This field is required
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                    <!-- End Text input element -->
+                                                    <input style="display: none;" name="post_id" id="post_id"
+                                                        value="107" />
+                                                    <!-- Begin Text input element -->
+                                                    <div class="col-md-6">
+                                                        <div class="quform-element">
+                                                            <label for="phone">Social Media
+                                                                <span class="quform-required">*</span>
+                                                            </label>
+                                                            <div class="quform-input">
+                                                                <!-- <input class="form-control" id="phone" type="text" name="url"
+                                  placeholder="App Store URL" /> -->
+                                                                <div style="display: flex;">
+                                                                    <select class="form-control" style=""
+                                                                        name="social_media" id="social">
+                                                                        <option value=1>Facebook</option>
+                                                                        <option value=2>LinkedIn</option>
+                                                                        <option value=3>Skype</option>
+                                                                    </select>
+                                                                    <input class="form-control social_media"
+                                                                        name="social_account" type="text"
+                                                                        style="border-left: 0; border-top-left-radius:0;  border-bottom-left-radius:0">
+                                                                    <div class="quform-errors-wrap" id="accountText">
+                                                                        <div class="quform-errors quform-cf"
+                                                                            style="display: block;">
+                                                                            <div class="quform-error">This field is
+                                                                                required</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                    </div>
+
+                                                    <div class="col-md-12">
+                                                        <div class="quform-submit-inner">
+                                                            <button class="butn" type="submit"
+                                                                id="btnSub"><span>Submit</span></button>
+                                                        </div>
+                                                        <div class="quform-loading-wrap text-start"><span
+                                                                class="quform-loading"></span></div>
+                                                    </div>
+                                                    <!-- End Submit button -->
+
+                                                </div>
+
+                                            </div>
+
+                                        </form>
+                                    </div>
+                                </div>
+                                <a href="#!" class="scroll-to-top"><i class="fas fa-angle-up"
+                                        aria-hidden="true"></i></a>
+
+                                <!-- end scroll to top -->
+
+                                <!-- all js include start -->
+
+                                <!-- jQuery -->
+                                <script src="/js/jquery.min.js"></script>
+
+                                <!-- popper js -->
+                                <script src="/js/enForm.js"></script>
+                                <!-- form scripts js -->
+
+                                <script>
+
+                                </script>
+                                <!-- all js include end -->
+
+
+                                <div class="separator"></div>
+                                <div class="row g-0">
+                                    <div class="col-md-6 mb-1-6 mb-md-0">
+
+                                    </div>
+
+
+                                </div>
+                                <div>
+                                </div>
+                            </div>
+                            <!-- end post -->
+
+
+                        </div>
+
+                    </div>
+                    <!-- end blog left -->
+
+                    <!-- blog right -->
+                    <div class="col-lg-4 col-md-12">
+                        <div class="ps-lg-1-6 ps-xl-1-9">
+                            <div class="side-bar">
+                                <style>
+                                    .postImg {
+                                        display: inline-block;
+                                        width: 80px;
+                                        height: 80px;
+                                        background-position: center center;
+                                        background-repeat: no-repeat;
+                                        background-size: cover;
+                                    }
+                                </style>
+                                <div class="widget">
+                                    <h6 class="widget-title">Popular Posts</h6>
+
+                                    <div class="media mb-3 border-bottom pb-3 border-color-extra-light-gray">
+                                        <!-- <img class="me-3 border-radius-4 postImg" src="file/3f/07/3f072cfe5b402ebf2b84cbb96845330b.png" alt="..."> -->
+                                        <div class="me-3 border-radius-4 postImg"
+                                            style="background-image: url('file/3f/07/3f072cfe5b402ebf2b84cbb96845330b.png')">
+                                        </div>
+                                        <div class="media-body align-self-center">
+                                            <h4 class="h6 mb-1"><a href="post104.html">2024东南亚APP市场发展报告</a></h4>
+                                            <a href="post104.html" class="small"><i
+                                                    class="far fa-calendar-check me-2"></i>05 Jul. 2024</a>
+                                        </div>
+                                    </div>
+
+                                    <div class="media mb-3 border-bottom pb-3 border-color-extra-light-gray">
+                                        <!-- <img class="me-3 border-radius-4 postImg" src="file/80/01/80016d2ec291eba91e467cfcc064b0fd.png" alt="..."> -->
+                                        <div class="me-3 border-radius-4 postImg"
+                                            style="background-image: url('file/80/01/80016d2ec291eba91e467cfcc064b0fd.png')">
+                                        </div>
+                                        <div class="media-body align-self-center">
+                                            <h4 class="h6 mb-1"><a href="post105.html">2024年巴西应用市场研究</a></h4>
+                                            <a href="post105.html" class="small"><i
+                                                    class="far fa-calendar-check me-2"></i>05 Jul. 2024</a>
+                                        </div>
+                                    </div>
+
+                                    <div class="media">
+                                        <!-- <img class="me-3 border-radius-4 postImg" src="file/52/d0/52d0255e3044f2b3a7e129e75d02a2a0.png" alt="..."> -->
+                                        <div class="me-3 border-radius-4 postImg"
+                                            style="background-image: url('file/52/d0/52d0255e3044f2b3a7e129e75d02a2a0.png')">
+                                        </div>
+                                        <div class="media-body align-self-center">
+                                            <h4 class="h6 mb-1"><a href="post109.html">2023年美国应用市场报告</a></h4>
+                                            <a href="post109.html" class="small"><i
+                                                    class="far fa-calendar-check me-2"></i>05 Jul. 2024</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <style>
+                                    .footer-style1 {
+                                        margin-top: 0 !important;
+                                    }
+                                </style>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end blog right -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER
+================================================== -->
+        <!--footer-->
+        <div class="footer">
+            <section>
+                <div class="footer_top">
+                    <div class="footer_imgBox">
+                        <img src="/huiying/img/footer/huiying_logo_whtie.svg" alt="logo"
+                            style="width: 100%; height: 100%;">
+                    </div>
+                    <!--<div class="footer_inputBox">-->
+                    <!--    <span class="sub-left"><img src="/huiying/img/footer/subscribe_left_32.svg" alt=""></span>-->
+                    <!--    <span class="sub-middle"><input class="sub-input" placeholder="Subscribe email to get news" type="text"></span>-->
+                    <!--    <span class="sub-btn">Subscribe</span>-->
+                    <!--    <span class="sub-right"><img src="/huiying/img/footer/subscribe_right_32.svg" alt=""></span>-->
+                    <!--</div>-->
+                    <div class="foooter_linkBox">
+                        <a href="https://www.linkedin.com/company/huiying/" target="_blank"><img
+                                src="/huiying/img/footer/link_in.svg"></a>
+                    </div>
+                </div>
+                <div class="footer_bottom">
+                    <div class="footer_sign">©2025 HuiYing. All rights reserved.</div>
+                    <div class="footer_other">
+                        <span class="footerOther_item"><a href="/terms.html" style="color: #FFFFFF;">Terms &
+                                Conditions</a></span>
+                        <span class="footerOther_line"></span>
+                        <span class="footerOther_item"><a href="/privacy.html" style="color: #FFFFFF;">Privacy
+                                Policy</a></span>
+                        <!--<span class="footerOther_line"></span>-->
+                        <!--<span class="footerOther_item"><a href="#" style="color: #FFFFFF;">Cookies</a></span>-->
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!--footer-->
+
+    </div>
+
+    <!-- start scroll to top -->
+    <!-- start scroll to top -->
+    <a href="#!" class="scroll-to-top"><i class="fas fa-angle-up" aria-hidden="true"></i></a>
+    <!-- end scroll to top -->
+
+    <!-- all js include start -->
+
+    <!-- jQuery -->
+    <script src="/js/jquery.min.js"></script>
+
+    <!-- popper js -->
+    <script src="/js/popper.min.js"></script>
+
+    <!-- bootstrap -->
+    <script src="/js/bootstrap.min.js"></script>
+
+    <!-- search -->
+    <script src="/search/search.js"></script>
+
+    <!-- navigation -->
+    <script src="/js/nav-menu.js"></script>
+
+    <!-- owl carousel -->
+    <script src="/js/owl.carousel.js"></script>
+
+    <!-- jquery.counterup.min -->
+    <script src="/js/jquery.counterup.min.js"></script>
+
+    <!-- stellar js -->
+    <script src="/js/jquery.stellar.min.js"></script>
+
+    <!-- waypoints js -->
+    <script src="/js/waypoints.min.js"></script>
+
+    <!-- countdown js -->
+    <script src="/js/countdown.js"></script>
+
+    <!-- jquery.magnific-popup js -->
+    <script src="/js/jquery.magnific-popup.min.js"></script>
+
+    <!-- lightgallery js -->
+    <script src="/js/lightgallery-all.js"></script>
+
+    <!-- mousewheel js -->
+    <script src="/js/jquery.mousewheel.min.js"></script>
+
+    <!-- wow js -->
+    <script src="/js/wow.js"></script>
+
+    <!-- custom scripts -->
+    <script src="/js/main.js"></script>
+
+    <!-- form plugins js -->
+    <script src="/quform/js/plugins.js"></script>
+
+    <!-- form scripts js -->
+    <script src="/quform/js/scripts.js"></script>
+
+    <!-- all js include end -->
+    <!-- all js include end -->
+    <!-- start scroll to top -->
+    <a href="#!" class="scroll-to-top"><i class="fas fa-angle-up" aria-hidden="true"></i></a>
+    <!-- end scroll to top -->
+
+    <!-- all js include start -->
+
+    <!-- jQuery -->
+    <script src="/js/jquery.min.js"></script>
+
+    <!-- popper js -->
+    <script src="/js/popper.min.js"></script>
+
+    <!-- bootstrap -->
+    <script src="/js/bootstrap.min.js"></script>
+
+    <!-- search -->
+    <script src="/search/search.js"></script>
+
+    <!-- navigation -->
+    <script src="/js/nav-menu.js"></script>
+
+    <!-- owl carousel -->
+    <script src="/js/owl.carousel.js"></script>
+
+    <!-- jquery.counterup.min -->
+    <script src="/js/jquery.counterup.min.js"></script>
+
+    <!-- stellar js -->
+    <script src="/js/jquery.stellar.min.js"></script>
+
+    <!-- waypoints js -->
+    <script src="/js/waypoints.min.js"></script>
+
+    <!-- countdown js -->
+    <script src="/js/countdown.js"></script>
+
+    <!-- jquery.magnific-popup js -->
+    <script src="/js/jquery.magnific-popup.min.js"></script>
+
+    <!-- lightgallery js -->
+    <script src="/js/lightgallery-all.js"></script>
+
+    <!-- mousewheel js -->
+    <script src="/js/jquery.mousewheel.min.js"></script>
+
+    <!-- wow js -->
+    <script src="/js/wow.js"></script>
+
+    <!-- custom scripts -->
+    <script src="/js/main.js"></script>
+
+    <!-- form plugins js -->
+    <!-- <script src="/quform/js/plugins.js"></script> -->
+
+    <!-- form scripts js -->
+    <!-- <script src="/quform/js/scripts.js"></script> -->
+
+    <!-- all js include end -->
+    <script src="/huiying/js/jquery-3.1.1-min.js"></script>
+    <script src="/huiying/js/jquery-easing-min.js"></script>
+    <script src="/huiying/js/header.js"></script>
+    <script src="/huiying/js/common.js"></script>
+    <script src="/huiying/js/cookies.js"></script>
+    <!--<script src="https://cdn.bootcss.com/vConsole/3.3.4/vconsole.min.js"></script>-->
+    <script>
+        // window.onload = function () {
+        //   let scrollY = document.documentElement.scrollTop || document.body.scrollTop
+        //   if (scrollY > 0) {
+        //     setTimeout(function () {
+        //       $('body,html').animate({
+        //         scrollTop: 0
+        //       }, {
+        //         duration: 600,
+        //         easing: 'easeInSine'
+        //       })
+        //     },0)
+        //   }
+        // }
+        // new VConsole()
+    </script>
+
+</body>
+
+</html>
